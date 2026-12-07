@@ -62,10 +62,10 @@ if (isset($_POST['login'])) {
             </div>
 
             <div class="my-auto py-4" style="max-width: 480px;">
-                <span class="badge bg-primary mb-3">10 Tabel Relasional &bull; 3NF &bull; Trigger Otomatis</span>
+                <span class="badge bg-primary mb-3">10 Tabel Relasional &bull; 3NF &bull; Otomatisasi Stok</span>
                 <h2 class="fw-bold display-6 mb-3">Kontrol stok dan transaksi harian dalam satu sistem terintegrasi.</h2>
                 <p class="text-secondary mb-4">
-                    Dirancang dengan pembagian hak akses berbasis peran (Admin, Kasir, Gudang), sinkronisasi stok otomatis via MySQL Trigger, serta pemantauan query SQL secara langsung.
+                    Dirancang dengan pembagian hak akses berbasis peran (Admin, Kasir, Gudang), sinkronisasi stok otomatis pada setiap transaksi, serta pemantauan query SQL secara langsung.
                 </p>
                 <div class="row g-3">
                     <div class="col-6">
@@ -136,16 +136,27 @@ if (isset($_POST['login'])) {
                         <span class="small fw-semibold text-secondary">Isi Cepat Akun Demo</span>
                         <span class="badge bg-secondary">Pass: 123456</span>
                     </div>
-                    <div class="d-flex flex-wrap gap-2">
-                        <button type="button" class="btn btn-sm btn-light border" onclick="isiDemo('raihan')">
-                            <span class="badge bg-primary me-1">Admin</span>raihan
-                        </button>
-                        <button type="button" class="btn btn-sm btn-light border" onclick="isiDemo('gunawan')">
-                            <span class="badge bg-info me-1">Kasir</span>gunawan
-                        </button>
-                        <button type="button" class="btn btn-sm btn-light border" onclick="isiDemo('aji')">
-                            <span class="badge bg-warning me-1">Gudang</span>aji
-                        </button>
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <button type="button" class="btn btn-sm btn-light border w-100 text-start" onclick="isiDemo('raihan')">
+                                <span class="badge bg-primary me-1">Admin</span>raihan
+                            </button>
+                        </div>
+                        <div class="col-6">
+                            <button type="button" class="btn btn-sm btn-light border w-100 text-start" onclick="isiDemo('gunawan')">
+                                <span class="badge bg-info me-1">Kasir</span>gunawan
+                            </button>
+                        </div>
+                        <div class="col-6">
+                            <button type="button" class="btn btn-sm btn-light border w-100 text-start" onclick="isiDemo('ilham')">
+                                <span class="badge bg-info me-1">Kasir</span>ilham
+                            </button>
+                        </div>
+                        <div class="col-6">
+                            <button type="button" class="btn btn-sm btn-light border w-100 text-start" onclick="isiDemo('aji')">
+                                <span class="badge bg-warning me-1">Gudang</span>aji
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
